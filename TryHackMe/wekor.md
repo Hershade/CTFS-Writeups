@@ -28,6 +28,7 @@ Un escaneo con nmap revela varios puertos abiertos, destacando el 80 (HTTP), 22 
 <img width="1112" height="373" alt="image" src="https://github.com/user-attachments/assets/12d8da1f-29e8-4f16-bef6-3d21921831a0" />
 
 Al revisar el puerto 80, el archivo robots.txt nos oculta algunas rutas. La más interesante es /comingreallysoon, la cual nos revela que el sitio web principal se encuentra en el directorio /it-next.
+
 <img width="643" height="242" alt="image" src="https://github.com/user-attachments/assets/df8b1060-451e-4b65-8999-ae1266ce5127" />
 <img width="728" height="136" alt="image" src="https://github.com/user-attachments/assets/0163b034-e744-460a-92f3-5ae7d9aea0d7" />
 
