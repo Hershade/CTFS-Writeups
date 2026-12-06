@@ -247,6 +247,8 @@ ssh -i id_rsa root@10.129.239.191
 
 <img width="1081" height="332" alt="image" src="https://github.com/user-attachments/assets/1dd283ea-a24f-4404-a600-a4b21290dc96" />
 
+---
+
 ## Lecciones Aprendidas
 * **Seguridad en recursos compartidos (NFS): Exponer exportaciones NFS sin restricciones de red ni control de acceso permite a cualquier atacante montar el sistema de archivos y extraer documentos sensibles.**
 
